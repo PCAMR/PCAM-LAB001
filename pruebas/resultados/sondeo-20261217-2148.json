@@ -1,0 +1,712 @@
+{
+ "ejecutado_utc": "2026-12-17T21:47:53",
+ "dolarapi": {
+  "status": 200,
+  "json": [
+   {
+    "moneda": "USD",
+    "casa": "oficial",
+    "nombre": "Oficial",
+    "compra": 1595,
+    "venta": 1645,
+    "fechaActualizacion": "2026-12-17T18:05:00.000Z"
+   },
+   {
+    "moneda": "USD",
+    "casa": "blue",
+    "nombre": "Blue",
+    "compra": 1675,
+    "venta": 1695,
+    "fechaActualizacion": "2026-12-17T21:05:00.000Z"
+   },
+   {
+    "moneda": "USD",
+    "casa": "bolsa",
+    "nombre": "Bolsa",
+    "compra": 1638.7,
+    "venta": 1678.5,
+    "fechaActualizacion": "2026-12-17T21:05:00.000Z"
+   },
+   {
+    "moneda": "USD",
+    "casa": "contadoconliqui",
+    "nombre": "Contado con liquidación",
+    "compra": 1742.6,
+    "venta": 1746.7,
+    "fechaActualizacion": "2026-12-17T21:05:00.000Z"
+   },
+   {
+    "moneda": "USD",
+    "casa": "mayorista",
+    "nombre": "Mayorista",
+    "compra": 1610,
+    "venta": 1619,
+    "fechaActualizacion": "2026-12-17T15:29:00.000Z"
+   },
+   {
+    "moneda": "USD",
+    "casa": "cripto",
+    "nombre": "Cripto",
+    "compra": 1735.77,
+    "venta": 1740.08,
+    "fechaActualizacion": "2026-12-17T21:05:00.000Z"
+   },
+   {
+    "moneda": "USD",
+    "casa": "tarjeta",
+    "nombre": "Tarjeta",
+    "compra": 2073.5,
+    "venta": 2138.5,
+    "fechaActualizacion": "2026-12-17T18:05:00.000Z"
+   }
+  ]
+ },
+ "argentinadatos_riesgo_pais": {
+  "status": 200,
+  "json": {
+   "valor": 877,
+   "fecha": "2026-12-16"
+  }
+ },
+ "data912": {
+  "mep": {
+   "status": 200,
+   "muestra": [
+    {
+     "ticker": "AAL",
+     "bid": 1505.036,
+     "ask": 1668.254,
+     "close": 1657.7287,
+     "mark": 1586.645,
+     "v_ars": 119530230.0,
+     "v_usd": 976.36,
+     "q_ars": 222.0,
+     "q_usd": 23.0,
+     "ars_bid": 10460.0,
+     "ars_ask": 10510.0,
+     "usd_bid": 6.3,
+     "usd_ask": 6.95,
+     "panel": "cedear"
+    },
+    {
+     "ticker": "AAP",
+     "bid": 1572.6644,
+     "ask": 1699.6337,
+     "close": 1632.5088,
+     "mark": 1636.149,
+     "v_ars": 15250620.0,
+     "v_usd": 147.16,
+     "q_ars": 122.0,
+     "q_usd": 9.0,
+     "ars_bid": 4545.0,
+     "ars_ask": 4640.0,
+     "usd_bid": 2.73,
+     "usd_ask": 2.89,
+     "panel": "cedear"
+    },
+    {
+     "ticker": "AAPL",
+     "bid": 1589.3155,
+     "ask": 1649.7696,
+     "close": 1640.3207,
+     "mark": 1619.5426,
+     "v_ars": 938189120.0,
+     "v_usd": 116196.3,
+     "q_ars": 1385.0,
+     "q_usd": 287.0,
+     "ars_bid": 28560.0,
+     "ars_ask": 28640.0,
+     "usd_bid": 17.36,
+     "usd_ask": 17.97,
+     "panel": "cedear"
+    },
+    {
+     "ticker": "ABBV",
+     "bid": 1590.8945,
+     "ask": 1667.0017,
+     "close": 1642.3841,
+     "mark": 1628.9481,
+     "v_ars": 70531200.0,
+     "v_usd": 4167.6,
+     "q_ars": 73.0,
+     "q_usd": 10.0,
+     "ars_bid": 49620.0,
+     "ars_ask": 49760.0,
+     "usd_bid": 29.85,
+     "usd_ask": 31.19,
+     "panel": "cedear"
+    },
+    {
+     "ticker": "ABEV",
+     "bid": 1597.4771,
+     "ask": 1675.06,
+     "close": 1671.0526,
+     "mark": 1636.2685,
+     "v_ars": 19991070.0,
+     "v_usd": 50.16,
+     "q_ars": 61.0,
+     "q_usd": 1.0,
+     "ars_bid": 13930.0,
+     "ars_ask": 13970.0,
+     "usd_bid": 8.34,
+     "usd_ask": 8.72,
+     "panel": "cedear"
+    }
+   ]
+  },
+  "ccl": {
+   "status": 200,
+   "muestra": [
+    {
+     "ticker_usa": "LOMA",
+     "ticker_ar": "LOMA",
+     "CCL_bid": 1735.0158,
+     "CCL_ask": 1753.1612,
+     "CCL_close": 1748.6842,
+     "CCL_mark": 1744.0789,
+     "ars_volume": 496354920.0,
+     "volume_rank": 51.0,
+     "arg_panel": "stock",
+     "usa_panel": "adr"
+    },
+    {
+     "ticker_usa": "SUPV",
+     "ticker_ar": "SUPV",
+     "CCL_bid": 1735.0814,
+     "CCL_ask": 1767.4632,
+     "CCL_close": 1764.2202,
+     "CCL_mark": 1751.1395,
+     "ars_volume": 1599536016.0,
+     "volume_rank": 26.0,
+     "arg_panel": "stock",
+     "usa_panel": "adr"
+    },
+    {
+     "ticker_usa": "GGAL",
+     "ticker_ar": "GGAL",
+     "CCL_bid": 1737.795,
+     "CCL_ask": 1742.1546,
+     "CCL_close": 1741.0281,
+     "CCL_mark": 1739.9741,
+     "ars_volume": 42168524130.0,
+     "volume_rank": 3.0,
+     "arg_panel": "stock",
+     "usa_panel": "adr"
+    },
+    {
+     "ticker_usa": "BBAR",
+     "ticker_ar": "BBAR",
+     "CCL_bid": 1747.6636,
+     "CCL_ask": 1758.0813,
+     "CCL_close": 1763.1442,
+     "CCL_mark": 1752.8616,
+     "ars_volume": 2667516525.0,
+     "volume_rank": 19.0,
+     "arg_panel": "stock",
+     "usa_panel": "adr"
+    },
+    {
+     "ticker_usa": "CEPU",
+     "ticker_ar": "CEPU",
+     "CCL_bid": 1720.8511,
+     "CCL_ask": 1755.6326,
+     "CCL_close": 1746.0181,
+     "CCL_mark": 1738.085,
+     "ars_volume": 1194291228.0,
+     "volume_rank": 30.0,
+     "arg_panel": "stock",
+     "usa_panel": "adr"
+    }
+   ]
+  },
+  "arg_bonds": {
+   "status": 200,
+   "total_filas": 198,
+   "ejemplo_campos": [
+    "symbol",
+    "q_bid",
+    "px_bid",
+    "px_ask",
+    "q_ask",
+    "v",
+    "q_op",
+    "c",
+    "pct_change"
+   ],
+   "filtrado": [
+    {
+     "symbol": "AL30",
+     "q_bid": 29606.0,
+     "px_bid": 87150.0,
+     "px_ask": 87300.0,
+     "q_ask": 37.0,
+     "v": 195541577.0,
+     "q_op": 81994.0,
+     "c": 87200.0,
+     "pct_change": 2.43
+    },
+    {
+     "symbol": "AL30D",
+     "q_bid": 4873.0,
+     "px_bid": 52.85,
+     "px_ask": 53.0,
+     "q_ask": 14615.0,
+     "v": 145395708.0,
+     "q_op": 48573.0,
+     "c": 52.95,
+     "pct_change": 2.62
+    },
+    {
+     "symbol": "AL35",
+     "q_bid": 99.0,
+     "px_bid": 112370.0,
+     "px_ask": 112480.0,
+     "q_ask": 3127.0,
+     "v": 4072549.0,
+     "q_op": 2932.0,
+     "c": 112400.0,
+     "pct_change": 3.13
+    },
+    {
+     "symbol": "AL35D",
+     "q_bid": 275177.0,
+     "px_bid": 67.53,
+     "px_ask": 69.0,
+     "q_ask": 8477.0,
+     "v": 2358702.0,
+     "q_op": 2110.0,
+     "c": 67.74,
+     "pct_change": 2.3
+    },
+    {
+     "symbol": "T15E7",
+     "q_bid": 50000000.0,
+     "px_bid": 158.2,
+     "px_ask": 158.21,
+     "q_ask": 436646747.0,
+     "v": 28937608766.0,
+     "q_op": 1226.0,
+     "c": 158.2,
+     "pct_change": 0.06
+    }
+   ]
+  },
+  "arg_notes": {
+   "status": 200,
+   "total_filas": 22,
+   "ejemplo_campos": [
+    "symbol",
+    "q_bid",
+    "px_bid",
+    "px_ask",
+    "q_ask",
+    "v",
+    "q_op",
+    "c",
+    "pct_change"
+   ],
+   "filtrado": []
+  },
+  "arg_corp": {
+   "status": 200,
+   "total_filas": 641,
+   "ejemplo_campos": [
+    "symbol",
+    "q_bid",
+    "px_bid",
+    "px_ask",
+    "q_ask",
+    "v",
+    "q_op",
+    "c",
+    "pct_change"
+   ],
+   "filtrado": [
+    {
+     "symbol": "MGCRD",
+     "q_bid": 10000.0,
+     "px_bid": 96.36,
+     "px_ask": 97.0,
+     "q_ask": 10000.0,
+     "v": 576000.0,
+     "q_op": 54.0,
+     "c": 96.65,
+     "pct_change": 0.03
+    },
+    {
+     "symbol": "MGCRO",
+     "q_bid": 10000.0,
+     "px_bid": 159600.0,
+     "px_ask": 160000.0,
+     "q_ask": 37000.0,
+     "v": 1523000.0,
+     "q_op": 69.0,
+     "c": 159600.0,
+     "pct_change": 0.19
+    },
+    {
+     "symbol": "YMCJD",
+     "q_bid": 800.0,
+     "px_bid": 99.3,
+     "px_ask": 99.65,
+     "q_ask": 252.0,
+     "v": 101013.0,
+     "q_op": 203.0,
+     "c": 99.65,
+     "pct_change": 0.67
+    },
+    {
+     "symbol": "YMCJO",
+     "q_bid": 4259.0,
+     "px_bid": 164000.0,
+     "px_ask": 164600.0,
+     "q_ask": 1712.0,
+     "v": 92404.0,
+     "q_op": 316.0,
+     "c": 164000.0,
+     "pct_change": 0.55
+    }
+   ]
+  },
+  "arg_stocks": {
+   "status": 200,
+   "total_filas": 95,
+   "ejemplo_campos": [
+    "symbol",
+    "q_bid",
+    "px_bid",
+    "px_ask",
+    "q_ask",
+    "v",
+    "q_op",
+    "c",
+    "pct_change"
+   ],
+   "filtrado": [
+    {
+     "symbol": "GGAL",
+     "q_bid": 10000.0,
+     "px_bid": 5375.0,
+     "px_ask": 5385.0,
+     "q_ask": 59547.0,
+     "v": 7830738.0,
+     "q_op": 15139.0,
+     "c": 5385.0,
+     "pct_change": 3.85
+    }
+   ]
+  },
+  "arg_cedears": {
+   "status": 200,
+   "total_filas": 1068,
+   "ejemplo_campos": [
+    "symbol",
+    "q_bid",
+    "px_bid",
+    "px_ask",
+    "q_ask",
+    "v",
+    "q_op",
+    "c",
+    "pct_change"
+   ],
+   "filtrado": [
+    {
+     "symbol": "DIA",
+     "q_bid": 6500.0,
+     "px_bid": 42680.0,
+     "px_ask": 42780.0,
+     "q_ask": 6512.0,
+     "v": 17126.0,
+     "q_op": 385.0,
+     "c": 42620.0,
+     "pct_change": 1.71
+    },
+    {
+     "symbol": "GLD",
+     "q_bid": 5000.0,
+     "px_bid": 11820.0,
+     "px_ask": 11850.0,
+     "q_ask": 5000.0,
+     "v": 140519.0,
+     "q_op": 980.0,
+     "c": 11800.0,
+     "pct_change": 1.02
+    },
+    {
+     "symbol": "QQQ",
+     "q_bid": 1.0,
+     "px_bid": 58125.0,
+     "px_ask": 58200.0,
+     "q_ask": 7100.0,
+     "v": 162674.0,
+     "q_op": 2599.0,
+     "c": 58250.0,
+     "pct_change": 4.01
+    },
+    {
+     "symbol": "SLV",
+     "q_bid": 5000.0,
+     "px_bid": 11380.0,
+     "px_ask": 11420.0,
+     "q_ask": 5000.0,
+     "v": 32322.0,
+     "q_op": 345.0,
+     "c": 11290.0,
+     "pct_change": 1.62
+    },
+    {
+     "symbol": "SPY",
+     "q_bid": 46.0,
+     "px_bid": 20880.0,
+     "px_ask": 20900.0,
+     "q_ask": 7500.0,
+     "v": 453770.0,
+     "q_op": 7172.0,
+     "c": 20910.0,
+     "pct_change": 2.85
+    },
+    {
+     "symbol": "XLB",
+     "q_bid": 6318.0,
+     "px_bid": 4667.5,
+     "px_ask": 4712.5,
+     "q_ask": 6318.0,
+     "v": 5174.0,
+     "q_op": 57.0,
+     "c": 4667.5,
+     "pct_change": 0.16
+    },
+    {
+     "symbol": "XLC",
+     "q_bid": 5947.0,
+     "px_bid": 10160.0,
+     "px_ask": 10220.0,
+     "q_ask": 5947.0,
+     "v": 1504.0,
+     "q_op": 65.0,
+     "c": 10150.0,
+     "pct_change": 1.75
+    },
+    {
+     "symbol": "XLE",
+     "q_bid": 5000.0,
+     "px_bid": 51100.0,
+     "px_ask": 51225.0,
+     "q_ask": 5000.0,
+     "v": 7224.0,
+     "q_op": 312.0,
+     "c": 51125.0,
+     "pct_change": 2.33
+    },
+    {
+     "symbol": "XLF",
+     "q_bid": 6300.0,
+     "px_bid": 47240.0,
+     "px_ask": 47360.0,
+     "q_ask": 6300.0,
+     "v": 7209.0,
+     "q_op": 421.0,
+     "c": 47180.0,
+     "pct_change": 1.5
+    },
+    {
+     "symbol": "XLK",
+     "q_bid": 112.0,
+     "px_bid": 6255.0,
+     "px_ask": 6280.0,
+     "q_ask": 6500.0,
+     "v": 52793.0,
+     "q_op": 486.0,
+     "c": 6245.0,
+     "pct_change": 4.6
+    },
+    {
+     "symbol": "XLP",
+     "q_bid": 6272.0,
+     "px_bid": 9555.0,
+     "px_ask": 9575.0,
+     "q_ask": 6272.0,
+     "v": 176919.0,
+     "q_op": 700.0,
+     "c": 9515.0,
+     "pct_change": -0.52
+    },
+    {
+     "symbol": "XLRE",
+     "q_bid": 7181.0,
+     "px_bid": 8535.0,
+     "px_ask": 8590.0,
+     "q_ask": 6795.0,
+     "v": 4804.0,
+     "q_op": 68.0,
+     "c": 8535.0,
+     "pct_change": 0.29
+    },
+    {
+     "symbol": "XLU",
+     "q_bid": 8000.0,
+     "px_bid": 4952.5,
+     "px_ask": 4965.0,
+     "q_ask": 8000.0,
+     "v": 328245.0,
+     "q_op": 469.0,
+     "c": 4960.0,
+     "pct_change": 1.32
+    },
+    {
+     "symbol": "XLY",
+     "q_bid": 6000.0,
+     "px_bid": 4650.0,
+     "px_ask": 4692.5,
+     "q_ask": 6000.0,
+     "v": 5700.0,
+     "q_op": 47.0,
+     "c": 4650.0,
+     "pct_change": 1.36
+    }
+   ]
+  },
+  "usa_stocks": {
+   "status": 200,
+   "total_filas": 3106,
+   "ejemplo_campos": [
+    "symbol",
+    "q_bid",
+    "px_bid",
+    "px_ask",
+    "q_ask",
+    "v",
+    "q_op",
+    "c",
+    "pct_change"
+   ],
+   "filtrado": []
+  }
+ },
+ "yahoo": {
+  "SPY": {
+   "meta_precio": 719.14,
+   "primer_cierre": 683.1699829101562,
+   "ultimo_cierre": 719.1400146484375,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "QQQ": {
+   "meta_precio": 667.39,
+   "primer_cierre": 613.1199951171875,
+   "ultimo_cierre": 667.3900146484375,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "DIA": {
+   "meta_precio": 490.23,
+   "primer_cierre": 483.6300048828125,
+   "ultimo_cierre": 490.2300109863281,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLP": {
+   "meta_precio": 88.02,
+   "primer_cierre": 77.69000244140625,
+   "ultimo_cierre": 88.0199966430664,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLK": {
+   "meta_precio": 165.48,
+   "primer_cierre": 144.3000030517578,
+   "ultimo_cierre": 165.47999572753906,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLF": {
+   "meta_precio": 54.25,
+   "primer_cierre": 54.93000030517578,
+   "ultimo_cierre": 54.25,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLE": {
+   "meta_precio": 58.69,
+   "primer_cierre": 45.650001525878906,
+   "ultimo_cierre": 58.689998626708984,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLRE": {
+   "meta_precio": 44.21,
+   "primer_cierre": 40.380001068115234,
+   "ultimo_cierre": 44.209999084472656,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLU": {
+   "meta_precio": 42.72,
+   "primer_cierre": 43.18000030517578,
+   "ultimo_cierre": 42.720001220703125,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLY": {
+   "meta_precio": 115.36,
+   "primer_cierre": 118.3499984741211,
+   "ultimo_cierre": 115.36000061035156,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLC": {
+   "meta_precio": 111.12,
+   "primer_cierre": 116.9000015258789,
+   "ultimo_cierre": 111.12000274658203,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "XLB": {
+   "meta_precio": 48.47,
+   "primer_cierre": 46.119998931884766,
+   "ultimo_cierre": 48.470001220703125,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "GLD": {
+   "meta_precio": 339.19,
+   "primer_cierre": 398.2799987792969,
+   "ultimo_cierre": 339.19000244140625,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "SLV": {
+   "meta_precio": 39.29,
+   "primer_cierre": 65.75,
+   "ultimo_cierre": 39.290000915527344,
+   "primera_fecha": 1767364200,
+   "ultima_fecha": 1797517800,
+   "n": 242
+  },
+  "^MERV": {
+   "meta_precio": 2848945.2,
+   "primer_cierre": 2848945.25,
+   "ultimo_cierre": 2848945.25,
+   "primera_fecha": 1792182243,
+   "ultima_fecha": 1792182243,
+   "n": 1
+  }
+ },
+ "stooq_spy": {
+  "error": "<HTTPError 404: 'Not Found'>"
+ }
+}
