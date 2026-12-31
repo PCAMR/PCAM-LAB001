@@ -1,10 +1,6 @@
 name: Sondeo de fuentes de precios
 on:
   workflow_dispatch:
-  push:
-    paths: ["pruebas/sondeo.py", ".github/workflows/sondeo.yml"]
-  schedule:
-    - cron: "15 21 * * 1-5"   # 18:15 hora argentina, después del cierre de BYMA
 permissions:
   contents: write
 jobs:
